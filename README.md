@@ -54,32 +54,76 @@ Configuration
 
 Environment variables using .env
 
-3. Application Architecture
+## 3. Application Architecture
 
-The application follows a client-server architecture. The React frontend communicates with the Express backend through REST API endpoints, while MongoDB stores application data.
+The project is organized into separate Backend and Frontend directories.
 
-PulseCRM/
+```text
+PulseCRM-MERN-Sales-Customer-Relationship-Platform-main/
 │
-├── backend/
-│   ├── controllers/       # Request handling and business logic
-│   ├── models/            # Mongoose database models
-│   ├── routes/            # API route definitions
-│   ├── middleware/        # Authentication and request middleware
-│   ├── config/            # Database configuration
-│   └── server.js          # Backend entry point
+├── Backend/
+│   ├── models/
+│   │   └── Product.js
+│   ├── server.js
+│   ├── package.json
+│   └── package-lock.json
 │
-├── frontend/
+├── Frontend/
 │   ├── public/
+│   │
 │   ├── src/
-│   │   ├── components/    # Reusable UI components
-│   │   ├── pages/         # Application pages
-│   │   ├── services/      # API integration
-│   │   └── App.js
-│   └── package.json
+│   │   ├── Components/
+│   │   │   ├── FormPage/
+│   │   │   │   ├── FormPage.css
+│   │   │   │   └── FormPage.jsx
+│   │   │   │
+│   │   │   ├── LoginPage/
+│   │   │   │   ├── LoginPage.css
+│   │   │   │   └── LoginPage.jsx
+│   │   │   │
+│   │   │   ├── TableView/
+│   │   │   │   ├── TableView.css
+│   │   │   │   └── TableView.jsx
+│   │   │   │
+│   │   │   └── Visualization/
+│   │   │       ├── Visualization.css
+│   │   │       └── Visualization.jsx
+│   │   │
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── App.test.js
+│   │   ├── firebase.js
+│   │   ├── index.css
+│   │   ├── index.js
+│   │   ├── reportWebVitals.js
+│   │   └── setupTests.js
+│   │
+│   ├── package.json
+│   ├── package-lock.json
+│   └── README.md
 │
+├── requirements.txt
+├── .gitignore
+├── image.png
+├── image-1.png
+├── image-2.png
+├── image-3.png
+├── image-4.png
+├── image-5.png
+├── LICENSE
+├── MongoDB Screenshot.png
 └── README.md
+```
 
-Note: The structure above represents the logical application architecture. Adjust folder names to match the actual repository.
+### Architecture Overview
+
+- **Backend:** Contains the Express server, MongoDB-related product model, and backend dependencies.
+- **Frontend:** Contains the React application, reusable components, page-specific styling, Firebase configuration, and application entry points.
+- **Components:** Organized into FormPage, LoginPage, TableView, and Visualization modules.
+- **Project Configuration:** Includes package configuration files, Python requirements, and Git ignore rules.
+- **Documentation & Screenshots:** Contains the README files, application screenshots, and project license.
+
+*Note: Environment files (`.env`) and `node_modules` directories are excluded from the architecture listing because they contain local configuration and installed dependencies rather than project source code.*
 
 4. Setup and Installation
 
