@@ -28,6 +28,7 @@ ChartJS.register(
   ArcElement
 );
 
+const API_BASE = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
 const STORAGE_KEY = 'crm_mock_products_v1';
 
 const SEED_PRODUCTS = [
